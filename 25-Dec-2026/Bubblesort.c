@@ -1,0 +1,44 @@
+/* 
+
+Sort the elements in an array using bubble sort in place
+
+*/
+
+#include <stdio.h>
+
+
+
+void print_array(int arr[], int n) {
+
+    
+}
+
+
+
+void bubbleSort(int arr[], int n) {
+    
+}
+
+
+int main () {
+
+
+
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+
+    int n = sizeof(arr)/sizeof(arr[0]);
+
+
+    printf("UnSorted array: \n");
+
+    print_array(arr, n);
+
+    
+    bubbleSort(arr, n);
+
+    printf("Sorted array: \n");
+
+    print_array(arr, n);
+    
+    return 0;
+}
